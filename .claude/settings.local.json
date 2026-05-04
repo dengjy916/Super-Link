@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m venv venv)",
+      "Bash(curl -s http://127.0.0.1:5000/api/groups)",
+      "Bash(curl -sI http://127.0.0.1:5000/api/groups)"
+    ]
+  }
+}

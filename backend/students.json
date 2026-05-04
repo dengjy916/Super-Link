@@ -1,0 +1,287 @@
+[
+  {
+    "student_id": "ou_phd_01",
+    "student_name": "王博",
+    "student_type": "博士生",
+    "group_name": "大模型底层组",
+    "status_light": "red",
+    "mood": "重度焦虑",
+    "ongoing_task": "自回归模型实验论证",
+    "difficulty": "实验代码复现失败",
+    "need_teacher_help": "急需排查计算图逻辑",
+    "research_phase": "实验论证",
+    "graduation_milestone": null,
+    "thesis_status": null,
+    "gpa_level": null,
+    "career_intention": null,
+    "message": [
+      { "message_source": "group", "recode_date": "2026-05-01" }
+    ]
+  },
+  {
+    "student_id": "ou_phd_02",
+    "student_name": "刘论",
+    "student_type": "博士生",
+    "group_name": "大模型底层组",
+    "status_light": "yellow",
+    "mood": "烦躁",
+    "ongoing_task": "整理前期对比实验数据",
+    "difficulty": "由于算力不足进度极其缓慢",
+    "need_teacher_help": "需协调集群资源",
+    "research_phase": "实验论证",
+    "graduation_milestone": null,
+    "thesis_status": null,
+    "gpa_level": null,
+    "career_intention": null,
+    "message": [
+      { "message_source": "private", "recode_date": "2026-05-02" }
+    ]
+  },
+  {
+    "student_id": "ou_phd_03",
+    "student_name": "陈博",
+    "student_type": "博士生",
+    "group_name": "类脑计算组",
+    "status_light": "green",
+    "mood": "专注",
+    "ongoing_task": "撰写顶会论文Method",
+    "difficulty": "无",
+    "need_teacher_help": "无",
+    "research_phase": "论文撰写",
+    "graduation_milestone": null,
+    "thesis_status": null,
+    "gpa_level": null,
+    "career_intention": null,
+    "message": [
+      { "message_source": "private", "recode_date": "2026-05-03" }
+    ]
+  },
+  {
+    "student_id": "ou_master_01",
+    "student_name": "林硕",
+    "student_type": "硕士生",
+    "group_name": "类脑计算组",
+    "status_light": "red",
+    "mood": "畏难",
+    "ongoing_task": "脉冲神经网络算法优化",
+    "difficulty": "收敛速度极慢",
+    "need_teacher_help": "需检查预处理脚本",
+    "research_phase": "实验论证",
+    "graduation_milestone": null,
+    "thesis_status": null,
+    "gpa_level": null,
+    "career_intention": "考公",
+    "message": [
+      { "message_source": "group", "recode_date": "2026-05-02" }
+    ]
+  },
+  {
+    "student_id": "ou_master_02",
+    "student_name": "李硕",
+    "student_type": "硕士生",
+    "group_name": "超纽后端组",
+    "status_light": "yellow",
+    "mood": "烦躁",
+    "ongoing_task": "撰写毕业论文第三章",
+    "difficulty": "跨语言调用原理图绘制卡壳",
+    "need_teacher_help": "无",
+    "research_phase": null,
+    "graduation_milestone": "论文初稿",
+    "thesis_status": "需指导",
+    "gpa_level": null,
+    "career_intention": "工作",
+    "message": [
+      { "message_source": "group", "recode_date": "2026-04-30" }
+    ]
+  },
+  {
+    "student_id": "ou_master_03",
+    "student_name": "张研",
+    "student_type": "硕士生",
+    "group_name": "求职冲刺组",
+    "status_light": "yellow",
+    "mood": "缺乏正反馈",
+    "ongoing_task": "准备大厂后端二面",
+    "difficulty": "连续两家止步一面",
+    "need_teacher_help": "需安排模拟面试疏导",
+    "research_phase": null,
+    "graduation_milestone": null,
+    "thesis_status": null,
+    "gpa_level": null,
+    "career_intention": "工作",
+    "message": [
+      { "message_source": "private", "recode_date": "2026-05-03" }
+    ]
+  },
+  {
+    "student_id": "ou_undergrad_01",
+    "student_name": "赵本",
+    "student_type": "本科生",
+    "group_name": "学业关注组",
+    "status_light": "red",
+    "mood": "迷茫",
+    "ongoing_task": "复习核心专业课",
+    "difficulty": "图论算法无法理解",
+    "need_teacher_help": "需安排线下基础辅导",
+    "research_phase": null,
+    "graduation_milestone": null,
+    "thesis_status": null,
+    "gpa_level": "学分预警",
+    "career_intention": "未定",
+    "message": [
+      { "message_source": "private", "recode_date": "2026-04-26" }
+    ]
+  },
+  {
+    "student_id": "ou_undergrad_02",
+    "student_name": "钱绩",
+    "student_type": "本科生",
+    "group_name": "学业关注组",
+    "status_light": "yellow",
+    "mood": "焦虑",
+    "ongoing_task": "期中考试冲刺",
+    "difficulty": "专业课成绩处于保研边缘，压力大",
+    "need_teacher_help": "需学业规划建议",
+    "research_phase": null,
+    "graduation_milestone": null,
+    "thesis_status": null,
+    "gpa_level": "及格",
+    "career_intention": "未定",
+    "message": [
+      { "message_source": "private", "recode_date": "2026-04-28" }
+    ]
+  },
+  {
+    "student_id": "ou_undergrad_03",
+    "student_name": "陈科",
+    "student_type": "本科生",
+    "group_name": "超级纽带竞赛组",
+    "status_light": "green",
+    "mood": "平稳",
+    "ongoing_task": "搭建Vue3可视化大屏",
+    "difficulty": "无",
+    "need_teacher_help": "无",
+    "research_phase": null,
+    "graduation_milestone": null,
+    "thesis_status": null,
+    "gpa_level": "优秀",
+    "career_intention": "保研",
+    "message": [
+      { "message_source": "group", "recode_date": "2026-05-03" }
+    ]
+  },
+  {
+    "student_id": "ou_undergrad_04",
+    "student_name": "吴优",
+    "student_type": "本科生",
+    "group_name": "超级纽带竞赛组",
+    "status_light": "green",
+    "mood": "积极",
+    "ongoing_task": "OpenClaw技能接口封装",
+    "difficulty": "无",
+    "need_teacher_help": "无",
+    "research_phase": null,
+    "graduation_milestone": null,
+    "thesis_status": null,
+    "gpa_level": "优秀",
+    "career_intention": "保研",
+    "message": [
+      { "message_source": "group", "recode_date": "2026-05-03" }
+    ]
+  },
+  {
+    "student_id": "ou_undergrad_05",
+    "student_name": "刘赛",
+    "student_type": "本科生",
+    "group_name": "挑战杯省赛组",
+    "status_light": "yellow",
+    "mood": "焦急",
+    "ongoing_task": "撰写商业计划书",
+    "difficulty": "缺乏竞品财务数据",
+    "need_teacher_help": "需提供行业报告渠道",
+    "research_phase": null,
+    "graduation_milestone": null,
+    "thesis_status": null,
+    "gpa_level": "良好",
+    "career_intention": "留学",
+    "message": [
+      { "message_source": "group", "recode_date": "2026-05-02" }
+    ]
+  },
+  {
+    "student_id": "ou_undergrad_06",
+    "student_name": "郭商",
+    "student_type": "本科生",
+    "group_name": "挑战杯省赛组",
+    "status_light": "green",
+    "mood": "平稳",
+    "ongoing_task": "制作路演PPT",
+    "difficulty": "无",
+    "need_teacher_help": "无",
+    "research_phase": null,
+    "graduation_milestone": null,
+    "thesis_status": null,
+    "gpa_level": "良好",
+    "career_intention": "考研",
+    "message": [
+      { "message_source": "group", "recode_date": "2026-05-03" }
+    ]
+  },
+  {
+    "student_id": "ou_undergrad_07",
+    "student_name": "周毕",
+    "student_type": "本科生",
+    "group_name": "前端毕设组",
+    "status_light": "red",
+    "mood": "逃避",
+    "ongoing_task": "完成登录模块",
+    "difficulty": "考研失败近期无心推进代码",
+    "need_teacher_help": "需心理疏导及重新定进度",
+    "research_phase": null,
+    "graduation_milestone": "中期检查",
+    "thesis_status": "延期高危",
+    "gpa_level": "及格",
+    "career_intention": "工作",
+    "message": [
+      { "message_source": "private", "recode_date": "2026-04-20" }
+    ]
+  },
+  {
+    "student_id": "ou_undergrad_08",
+    "student_name": "孙研",
+    "student_type": "本科生",
+    "group_name": "文献调研组",
+    "status_light": "green",
+    "mood": "平稳",
+    "ongoing_task": "整理教育AI最新综述",
+    "difficulty": "无",
+    "need_teacher_help": "无",
+    "research_phase": "文献调研",
+    "graduation_milestone": null,
+    "thesis_status": null,
+    "gpa_level": "优秀",
+    "career_intention": "考研",
+    "message": [
+      { "message_source": "group", "recode_date": "2026-05-01" }
+    ]
+  },
+  {
+    "student_id": "ou_undergrad_09",
+    "student_name": "郑面",
+    "student_type": "本科生",
+    "group_name": "求职冲刺组",
+    "status_light": "green",
+    "mood": "平稳",
+    "ongoing_task": "准备省考面试",
+    "difficulty": "无",
+    "need_teacher_help": "无",
+    "research_phase": null,
+    "graduation_milestone": null,
+    "thesis_status": null,
+    "gpa_level": "良好",
+    "career_intention": "考公",
+    "message": [
+      { "message_source": "private", "recode_date": "2026-05-02" }
+    ]
+  }
+]
