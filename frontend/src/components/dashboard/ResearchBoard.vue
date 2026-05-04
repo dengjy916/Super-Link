@@ -33,7 +33,7 @@ function buildTreemapOption() {
         roam: false,
         nodeClick: false,
         breadcrumb: {
-          show: true,
+          show: false,
           height: 26,
           itemStyle: {
             color: '#1e293b',
